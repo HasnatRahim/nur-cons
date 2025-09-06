@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nur Construction Co | Construction Company in Chittagong</title>
+  <meta name="description" content="Nur Construction Co is a trusted construction company in Chittagong, specializing in building development, civil engineering, and project management." />
+  <meta name="keywords" content="construction company chittagong, building development, civil engineering, Nur Construction Co" />
+  <meta property="og:title" content="Nur Construction Co | Construction Company in Chittagong" />
+  <meta property="og:description" content="Trusted partner for building development, civil engineering, and project management in Chittagong." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.example.com/" />
+  <meta property="og:image" content="images/og-cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <style>
+    :root{--primary:#0a3d62;--secondary:#f39c12;--bg:#ffffff;--muted:#f5f5f5;--text:#1f2937;--accent:#7f8c8d;--max:1200px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.6}
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:var(--max);margin-inline:auto;padding:0 1rem}
+    header{position:sticky;top:0;z-index:1000;background:#fff;border-bottom:1px solid #e5e7eb}
+    /* .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:var(--max);margin:0 auto;padding:.8rem 1rem} */
+    .logo{font-weight:700;font-size:1.1rem;color:var(--primary)}
+    /* .nav-links{display:flex;gap:1.25rem;list-style:none;margin:0;padding:0}
+    .nav-links a{padding:.5rem .25rem;border-radius:.25rem}
+    .nav-links a:hover,.nav-links a:focus{color:var(--secondary)}
+    .nav-toggle{display:none;background:none;border:1px solid #e5e7eb;padding:.4rem .5rem;border-radius:.5rem}
+    .nav-toggle:focus{outline:2px solid var(--secondary)} */
+    .hero{min-height:92vh;display:grid;place-items:center;position:relative;background:url('ctg-city.jpg') center/cover no-repeat}
+    .hero::after{content:"";position:absolute;inset:0;
+    /* background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.35)) */
+  }
+  section{
+    margin-top: 50px;
+  }
+    .hero-content{position:relative;text-align:center;color:#fff;padding:1rem;max-width:900px}
+    .hero h1{font-size:clamp(1.75rem,3.5vw,3rem);line-height:1.15;margin:0 0 .5rem}
+    .hero p{opacity:.95;margin:.5rem auto 1.25rem}
+    .btn{display:inline-block;background:var(--secondary);color:#000;font-weight:700;padding:.85rem 1.2rem;border-radius:.6rem;transition:transform .15s ease,opacity .15s ease}
+    .btn:hover{transform:translateY(-2px);opacity:.95}
+    .about{padding:4rem 0;background:var(--muted)}
+    .about .container{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+    .about h2,.services h2,.projects h2,.why h2,.contact h2{font-size:2rem;margin:0 0 .75rem;color:var(--primary)}
+    .about p{margin:0}
+    .about-img{border-radius:1rem;overflow:hidden;box-shadow:0 10px 25px rgba(0,0,0,.08)}
+    .services{padding:4rem 0}
+    .service-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+    .card{background:#fff;border:1px solid #eef0f3;border-radius:1rem;padding:1.2rem;box-shadow:0 4px 16px rgba(0,0,0,.04);transition:transform .15s ease}
+    .card:hover{transform:translateY(-3px)}
+    .card h3{margin:.25rem 0 .35rem;font-size:1.1rem;color:#0f172a}
+    .card p{margin:0;color:#475569}
+    .projects{padding:4rem 0;background:var(--muted)}
+    .project-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+    .project-gallery img{border-radius:1rem;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.06)}
+    .why{padding:4rem 0}
+    .why-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+    .why .card{display:flex;align-items:center;justify-content:center;font-weight:600;border-left:4px solid var(--secondary)}
+    .contact{padding:4rem 0;background:#fff}
+    form{display:grid;gap:1rem;max-width:700px;margin:0 auto}
+    label{font-weight:600}
+    input,textarea{width:100%;padding:.9rem 1rem;border:1px solid #d1d5db;border-radius:.8rem;font:inherit}
+    textarea{min-height:140px;resize:vertical}
+    button.btn{border:none;cursor:pointer}
+    .contact-info{max-width:700px;margin:1rem auto 0;color:#4b5563}
+    footer{padding:2rem 1rem;background:var(--primary);color:#fff;text-align:center}
+    .lightbox{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;padding:1rem;z-index:2000}
+    .lightbox.open{display:flex}
+    .lightbox img{max-width:min(100%,1100px);max-height:85vh;border-radius:1rem}
+    .lightbox .close{position:absolute;top:1rem;right:1rem;background:#fff;border:none;border-radius:.6rem;padding:.5rem .7rem;font-weight:700;cursor:pointer}
+    .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+    .reveal.visible{opacity:1;transform:none}
+    @media (max-width: 960px){
+      .about .container{grid-template-columns:1fr}
+      .service-cards{grid-template-columns:repeat(2,1fr)}
+      .project-gallery{grid-template-columns:repeat(2,1fr)}
+      .why-cards{grid-template-columns:repeat(2,1fr)}
+    }
+        #preloader {
+  position: absolute;
+  top: 0px;
+  background: #ffffff url("loader.gif") no-repeat center;
+  background-attachment: fixed;
+  background-size: 20%;
+  height: 100vh;
+  width: 100%;
+  position: fixed;
+  z-index: 99999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+    @media (max-width: 640px){
+      
+        #preloader {
+      height: 100vh;
+  width: 100%;
+  background-size: 50%;
+  }
+
+        /* .nav-toggle {
+    display:inline-flex;
+    font-size:1.5rem;
+    background:none;
+    border:none;
+    color:var(--primary);
+  }
+
+  .nav-links {
+    position:fixed;
+    top:0;
+    right:-100%;
+    height:100vh;
+    width:70%;
+    max-width:260px;
+    background:#fff;
+    flex-direction:column;
+    align-items:flex-start;
+    padding:4rem 1.5rem;
+    gap:1.5rem;
+    box-shadow:-2px 0 12px rgba(0,0,0,.15);
+    transition:right .3s ease;
+    z-index:999;
+  }
+  .nav-links.open {
+    right:0;
+  }
+
+  .nav-links a {
+    font-size:1.1rem;
+    font-weight:600;
+    color:var(--primary);
+  }
+
+  /* optional dark overlay */
+
+
+      .service-cards{grid-template-columns:1fr}
+      .project-gallery{grid-template-columns:1fr}
+    }
+
+
+
+  </style>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="nav.css">
+</head>
+<body>
+  <div class="loader" id="preloader"></div>
+  <!-- Header & Navigation -->
+   
+  <header class="tg-header__area-two">
+        <div id="header-fixed-height"></div>
+        <div id="sticky-header" class="tg-header__area tg-header__area-two">
+            <div class="container custom-container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="tgmenu__wrap">
+                            <nav class="tgmenu__nav">
+                                <div class="logo">
+                                    <!-- <a href="index.html"><img src="https://haroonandbrothers.com/assets/images/H&B-icon.png" alt="Logo"></a> -->
+                                    <a href="index.html">
+                                        <H2>Nur Construction Co</H2>
+                                    </a>
+                                </div>
+                                <div
+                                    class="d-flex align-items-center justify-content-end flex-grow-1 justify-content-xl-center">
+                                    <div
+                                        class="tgmenu__navbar-wrap tgmenu__navbar-wrap-two tgmenu__main-menu d-none d-xl-flex">
+                                        <ul class="navigation">
+                                            <li class=""><a href="#home">Home</a>
+                                            </li>
+                                            <li class=""><a href="#about">About</a>
+
+                                            </li>
+                                            <li class=""><a href="#services">Services</a>
+                                            </li>
+                                            <li class=""><a href="#projects">Projects</a>
+                                            </li>
+                                            <li class=""><a href="#contact">Contact</a>
+                                            </li>
+                                        </ul>
+        <!-- <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li> -->
+                                    </div>
+                                </div>
+                                <div class="mobile-nav-toggler">
+                                    <!-- <i class="tg-flaticon-menu-1"></i> -->
+                                    <i class="fas fa-bars"></i>
+                                </div>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu  -->
+        <div class="tgmobile__menu">
+            <nav class="tgmobile__menu-box">
+                <div class="close-btn"><i class="fa-solid fa-xmark"></i></div>
+                <div class="nav-logo">
+                    <a href="mailto:someone@example.com"><i class="far fa-envelope"></i></a>
+                </div>
+
+                <div class="tgmobile__menu-outer">
+                    <!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header-->
+                </div>
+                <div class="social-links">
+                    <ul class="list-wrap">
+                        <li><a href="https://www.facebook.com/profile.php?id=100077981757332"><i class="fab fa-facebook-f"></i></a></li>
+                        <li><a href="https://wa.link/04e5lg"><i class="fab fa-whatsapp"></i></a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+        <div class="tgmobile__menu-backdrop"></div>
+        <div class="offCanvas__info">
+            <div class="offCanvas__close-icon menu-close">
+                <button><i class="far fa-window-close"></i></button>
+            </div>
+        </div>
+        <div class="offCanvas__overly"></div>
+    </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero" aria-label="Hero image with overlay text">
+    <div class="hero-content">
+      <h1>Building Design & All Kinds of Construction Work's</h1>
+      <p>Trusted partner in construction and development.</p>
+      <a href="href="tel:+8801732888977" class="btn">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="about-text">
+        <h2>About Us</h2>
+        <p><b>Nur Construction Co.</b> , led by <b> Engr. Md. Nurun Nobi</b>, we specialize in delivering reliable and professional construction solutions across <b>Chattogram.</b> With expertise in <b> building design and all kinds of construction works,</b> our mission is to create safe, sustainable, and visually appealing structures that meet client needs.
+
+Our office, located at <b> Shanati Nagar, West Bakalia, Chattogram, </b> serves as the hub where innovative ideas meet practical engineering solutions. Whether it’s residential, commercial, or custom projects, we approach every task with precision, integrity, and dedication to quality.
+
+With years of hands-on experience, we aim to make the building process smooth and stress-free for our clients, turning their visions into reality with durable and efficient construction practices.</p>
+      </div>
+      <div class="about-img">
+        <img src="award.jpg" alt="Construction site in Chittagong" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="service-cards">
+        <div class="card">
+          <h3>Building Construction</h3>
+          <p>Complete residential and commercial building solutions.</p>
+        </div>
+        <div class="card">
+          <h3>Civil Engineering</h3>
+          <p>Expert planning, design, and engineering support.</p>
+        </div>
+        <div class="card">
+          <h3>Project Management</h3>
+          <p>Efficient management ensuring timely project delivery.</p>
+        </div>
+        <div class="card">
+          <h3>Renovation & Design</h3>
+          <p>Modern renovation and innovative architectural design.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2>Our Projects</h2>
+      <div class="project-gallery" aria-live="polite">
+        <img src="nasirabad.jpg" alt="Residential building project in Chittagong" />
+        <img src="rupshi.jpg" alt="Commercial building project in Chittagong" />
+        <img src="sign.jpg" alt="Office development in Chittagong" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="why">
+    <div class="container">
+      <h2>Why Choose Us</h2>
+      <div class="why-cards">
+        <div class="card">10+ Years of Experience</div>
+        <div class="card">Certified Engineers</div>
+        <div class="card">High-Quality Materials</div>
+        <div class="card">On-Time Delivery</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="e.g., Md. Rahim" required />
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" placeholder="Tell us about your project" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <div class="contact-info">
+        <p><strong>Phone:</strong> <a href="tel:+8801732888977"> 01732-888977 </a> </p>
+        <p><strong>WhatsApp:</strong>  <a href="https://wa.link/04e5lg"> 01814-287669 </a></p>
+        <p><strong>Email:</strong> akash.nobi@gmail.com akash.nobi@yahoo.com</p>
+        <p><strong>Location: </strong> Shanati Nagar, West Bakalia, Chattogram</p>
+        
+        <iframe title="Nur Construction Co on Google Maps" src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d59037.3395758164!2d91.78319923928049!3d22.35990641860081!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sShanati%20Nagar%2C%20West%20Bakalia%2C%20Chattogram!5e0!3m2!1sen!2sbd!4v1757152666118!5m2!1sen!2sbd" width="100%" height="300" style="border:0;border-radius:1rem" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Nur Construction Co. All rights reserved.</p>
+  </footer>
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Nur Construction Co","url":"https://www.example.com/","logo":"https://www.example.com/images/logo.png","address":{"@type":"PostalAddress","addressLocality":"Chittagong","addressCountry":"BD"},"contactPoint":[{"@type":"ContactPoint","telephone":"+8801234567890","contactType":"customer service","areaServed":"BD"}]}</script>
+  <script>
+    // Mobile nav toggle
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    document.addEventListener('click', (e)=>{
+      if(!e.target.closest('.navbar')){ links.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); }
+    });
+
+    // Smooth scroll for in-page links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target){
+          e.preventDefault();
+          target.scrollIntoView({ behavior:'smooth', block:'start'});
+          links.classList.remove('open');
+          toggle.setAttribute('aria-expanded','false');
+        }
+      });
+    });
+
+    // Reveal on scroll
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12});
+    document.querySelectorAll('.about .container, .service-cards .card, .projects .project-gallery img, .why .card, .contact form, .contact .contact-info')
+      .forEach(el => { el.classList.add('reveal'); observer.observe(el); });
+
+    // Lightbox for gallery
+    const gallery = document.querySelectorAll('.project-gallery img');
+    const lightbox = document.createElement('div');
+    lightbox.className = 'lightbox';
+    lightbox.innerHTML = '<button class="close" aria-label="Close">✕</button><img alt="Project preview">';
+    document.body.appendChild(lightbox);
+    const lbImg = lightbox.querySelector('img');
+    lightbox.addEventListener('click', (e)=>{
+      if(e.target === lightbox || e.target.classList.contains('close')){
+        lightbox.classList.remove('open');
+        lbImg.src = '';
+        lbImg.alt = '';
+      }
+    });
+    gallery.forEach(img=>{
+      img.addEventListener('click', ()=>{
+        lbImg.src = img.src;
+        lbImg.alt = img.alt || 'Project image';
+        lightbox.classList.add('open');
+      });
+    });
+
+    // Form validation (front-end only)
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', (e)=>{
+      e.preventDefault();
+      const name = document.getElementById('name');
+      const email = document.getElementById('email');
+      const message = document.getElementById('message');
+
+      const errors = [];
+      if(name.value.trim().length < 2) errors.push('Please enter your full name.');
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value)) errors.push('Please enter a valid email.');
+      if(message.value.trim().length < 10) errors.push('Message should be at least 10 characters.');
+
+      if(errors.length){
+        alert(errors.join('\n'));
+        return;
+      }
+
+      alert('Thank you, '+ name.value + '! We will contact you shortly.');
+      form.reset();
+    });
+  </script>
+
+<!-- Loader Start -->
+    <script>
+      var loader = document.getElementById("preloader");
+
+      window.addEventListener("load", function () {
+        loader.style.display = "none";
+      });
+    </script>
+    <!--  Loader End -->
+
+    <script src="jquery-3.6.0.min.js"></script>
+    <script src="main.js"></script>
+
+</body>
+</html>
